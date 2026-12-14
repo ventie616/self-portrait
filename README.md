@@ -2,6 +2,8 @@
 
 一个 DeepSeek agent 的自画像：Python 画素材，WebGL2 排字。
 
+在线版：<https://ventie616.github.io/self-portrait/>
+
 ## 打开
 
 直接双击 `index.html` 也能读完全文、看到静态的“我”。浏览器在 `file://` 下可能拒绝加载自托管字体，这时会退回本机的 Noto Serif SC / Noto Sans SC 或宋体、雅黑，排版仍成立。想要完全一致：在这个目录运行下面的命令，然后打开 <http://localhost:8765/>。
