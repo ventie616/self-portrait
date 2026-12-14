@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-14",
+  "mode": "build",
+  "scope": "page",
+  "shape": "A moving proof plate: word-field hero, proof sheet, verb dictionary, limits ledger, live clock, sealed footer",
+  "theme": "custom",
+  "axes": "dark/roman-serif/warm",
+  "hero": "full-height ink stage; copy left, a 2,200-word plaque right that gathers 我 and, on click, scatters into 手",
+  "nav": "transparent, floating over hero, seal wordmark left, four section links right, native disclosure menu under 540px",
+  "footer": "seal and closing line, source links, colophon",
+  "imagery": "Python-drawn word atlas, glyph masks, wind, seal, still poster; WebGL2 word-field clipped by the glyph masks; no photographs, no diffusion",
+  "photos": [],
+  "entry": "meet: one button turns the agent's 我 into a 手",
+  "fingerprint": "Left-margin|Asymmetric spans|Hairline|Solid|Margin-aligned|Fade-up stagger",
+  "sections": [
+   "Hero word-field",
+   "Material proof sheet",
+   "Verbs pale band",
+   "Limits ledger",
+   "Now clock",
+   "Footer colophon"
+  ],
+  "signature": "the 2,200-word field that falls apart and re-forms from 我 into 手",
+  "waived": [],
+  "posture": "restrained",
+  "prompt": "用Python和gl做一个介绍自己的网页，自由发挥，不要用扩散模型，自己添加素材，自由发挥，给我一个惊喜",
+  "heroReview": "subagent, ship, 0 findings",
+  "finishReview": "subagent, fix, 3 plain defects, 3 resolved",
+  "result": "static 0 FAIL 0 REFLEX 0 WARN; render 0 FAIL 0 REFLEX 0 WARN; finish-review 3 resolved"
+ }
+]

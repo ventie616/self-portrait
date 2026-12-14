@@ -1,0 +1,21 @@
+{
+  "project": "self-portrait",
+  "scope": "greenfield",
+  "checked": {
+    "design_md": "none in the workspace root or the new project folder",
+    "brand_spec": "none; the name DeepSeek is the running product, not a client brand",
+    "existing_app_url_or_folder": "none; the workspace holds unrelated past projects",
+    "package_json_or_framework": "none; the page is plain HTML, CSS, JS",
+    "inspo_mcp": "not present",
+    "together_api_key": "not used; generated stills were not requested"
+  },
+  "found": [],
+  "preserved": ["nothing; new project in self-portrait/"],
+  "introduced": [
+    "build.py: Python 3.12 + numpy + Pillow asset pipeline and page assembler",
+    "src/page.html -> index.html; tokens.css, base.css, style.css; app.js (WebGL2 word-field)",
+    "assets/: atlas.png, masks.png, noise.png, plate-alphabet.png, plate-glyphs.png, plate-wind.png, seal.png, favicon.png, poster-field.png, hero-data.js",
+    "fonts/: self-hosted subsets of Noto Serif SC and Noto Sans SC"
+  ],
+  "notes": "The user asked for a self-introductory page built with Python and GL, with self-made assets and no diffusion model; custom direction was taken (free rein, surprise me)."
+}

@@ -1,0 +1,99 @@
+:root {
+  /* spacing */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+  --space-5xl: 192px;
+  --space-block: clamp(104px, 11vw, 160px);
+  --space-block-light: clamp(80px, 8vw, 120px);
+  --pad-hero-top: clamp(104px, 12svh, 144px);
+  --pad-hero-bottom: clamp(48px, 6svh, 72px);
+  --pad-hero-mobile: clamp(88px, 12svh, 112px);
+  --gutter: clamp(20px, 4.5vw, 64px);
+  --gap-columns: 24px;
+  --gap-plates: 32px;
+
+  /* type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-lead: clamp(1.125rem, 0.45vw + 1rem, 1.45rem);
+  --text-title: clamp(1.35rem, 1.4vw + 0.6rem, 2.1rem);
+  --text-display: clamp(3.7rem, 6.4vw + 0.55rem, 7.3rem);
+  --text-section: clamp(2.55rem, 3.4vw + 0.75rem, 4.6rem);
+  --text-statement: clamp(1.55rem, 2.3vw + 0.55rem, 2.8rem);
+  --text-verb: clamp(2.7rem, 4vw + 0.6rem, 4.7rem);
+  --text-figure: clamp(1.55rem, 2vw + 0.4rem, 2.4rem);
+  --text-clock: clamp(4.2rem, 9.5vw - 1.5rem, 9.6rem);
+  --text-foot: clamp(1.7rem, 2.8vw + 0.5rem, 3rem);
+
+  /* motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* colour: ink ground (the page's main surface) */
+  --color-paper: oklch(18% 0.012 139.4);
+  --color-paper-2: oklch(21.8% 0.016 141.1);
+  --color-paper-3: oklch(24.9% 0.02 142);
+  --color-ink: oklch(92.3% 0.019 86.1);
+  --color-ink-2: oklch(82.1% 0.02 87.5);
+  --color-muted: oklch(71.6% 0.023 112.8);
+  --color-rule: oklch(33.5% 0.027 136.8);
+  --color-rule-soft: oklch(27.4% 0.021 139.4);
+  --color-accent: oklch(62.6% 0.185 35.3);
+  --color-accent-ink: oklch(18% 0.012 139.4);
+  --color-focus: oklch(68.1% 0.176 37.6);
+
+  /* colour: the pale sage band (the verbs) */
+  --color-paper-light: oklch(87.3% 0.021 124.7);
+  --color-paper-light-2: oklch(84.8% 0.023 126.3);
+  --color-ink-light: oklch(21% 0.017 133.9);
+  --color-muted-light: oklch(46.7% 0.027 126.7);
+  --color-rule-light: oklch(77.8% 0.022 121.9);
+  --color-accent-deep: oklch(50.2% 0.15 34.8);
+  --color-focus-light: oklch(50.2% 0.15 34.8);
+
+  /* colours the shader reads (the same three, in hex) */
+  --gl-bone: #ebe5d8;
+  --gl-muted: #a3a595;
+  --gl-accent: #e1522d;
+
+  /* faces: a Song serif for the voice, a sans for the notes */
+  --font-display: "Serif SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: "Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-outlier: var(--font-body);
+
+  /* geometry */
+  --container: 1440px;
+  --radius-card: 2px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-card: none;
+  --tracking-display: 0;
+
+  /* layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* page-level swap points */
+  --theme-paper: var(--color-paper);
+  --theme-ink: var(--color-ink);
+}
